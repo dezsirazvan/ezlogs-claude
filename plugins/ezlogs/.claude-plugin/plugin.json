@@ -1,0 +1,10 @@
+{
+  "name": "ezlogs",
+  "displayName": "EZLogs",
+  "version": "0.1.0",
+  "description": "Your app's activity log in Claude Code: who did what, what failed and why, what changed at a deploy. Read-only, over MCP.",
+  "author": { "name": "EZLogs", "url": "https://ezlogs.io" },
+  "homepage": "https://ezlogs.io/mcp/",
+  "license": "MIT",
+  "keywords": ["activity-log", "observability", "audit", "mcp", "rails", "nextjs", "supabase"]
+}

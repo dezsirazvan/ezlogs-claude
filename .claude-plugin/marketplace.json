@@ -1,0 +1,12 @@
+{
+  "name": "ezlogs",
+  "description": "EZLogs for Claude Code: your app's activity log, read-only, in every coding session.",
+  "owner": { "name": "EZLogs", "url": "https://ezlogs.io" },
+  "plugins": [
+    {
+      "name": "ezlogs",
+      "source": "./plugins/ezlogs",
+      "description": "Connects the EZLogs MCP server and teaches Claude when to read what really happened in your app: before changing code, on a user's report, after a deploy."
+    }
+  ]
+}
