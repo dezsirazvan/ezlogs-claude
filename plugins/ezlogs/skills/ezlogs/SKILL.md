@@ -39,8 +39,8 @@ Read the resource `ezlogs://app/overview` once per session. It gives you:
 3. **When asked "is anything broken?"**
    - Call `failures` first. It groups failures by kind, with reasons, people and examples.
    - Then call `stuck` for who did not get through, per person.
-   - Read `fields_not_saved` and every `note` in the answers. Lost input (a note typed and silently dropped) is not a
-     failure, and it only appears there.
+   - Read `fields_not_saved` and every `note` in the answers. Lost input (a note typed and silently dropped) is a
+     problem for that person, counted apart from failures; it appears only there.
 4. **After a deploy or a fix.**
    - Call `changes`. Without `since` it compares the time around the newest deploy EZLogs saw. It shows:
      - counts and failure rates before and after;
