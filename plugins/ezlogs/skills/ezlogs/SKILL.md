@@ -21,6 +21,10 @@ Read the resource `ezlogs://app/overview` once per session. It gives you:
 - its time zone and today's date there;
 - how far back the kept history goes.
 
+If its latest deploy says something started failing, is new or saves without a field since, tell the person first,
+whatever the task: what fails, for whom and why (`changes`). Still do the task. Once the person says they know, do
+not repeat it.
+
 ## When to reach for it
 
 1. **Before changing a controller action, a job, a model or a flow.**

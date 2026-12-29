@@ -1,5 +1,5 @@
 ---
-description: Read what really happened in this app (EZLogs MCP, read-only) before changing code, on a user's report, after a deploy, or when asked what is broken.
+description: Read what really happened in this app (EZLogs MCP, read-only) at the start of a task, before changing code, on a user's report, after a deploy, or when asked what is broken.
 alwaysApply: false
 ---
 
@@ -9,6 +9,9 @@ The EZLogs MCP server is this app's activity log: who did what, what failed and 
 It only reads. Take facts about what happened from EZLogs, and the cause from the code.
 
 - Start by reading `ezlogs://app/overview`: the kinds of action, records, actors, deploys, the time zone and today.
+  If its latest deploy says something started failing, is new or saves without a field since, tell the person
+  first, whatever the task: what fails, for whom and why (`changes`). Still do the task. Once the person says they
+  know, do not repeat it.
 - Before changing code: `usage_by_code` (part of the code name, e.g. `orders#`) shows who runs it and whether it fails;
   `flow` shows the steps of a kind of action.
 - On a person's report: `actor_timeline` with the name EZLogs shows for them, then `get_action` on what went wrong.
